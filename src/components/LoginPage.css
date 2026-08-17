@@ -1,0 +1,296 @@
+/* ==========================================================================
+   StudySystem AI — LoginPage styles
+   ========================================================================== */
+
+:root {
+  --lp-blue: #2f5eff;
+  --lp-blue-dark: #1e46e0;
+  --lp-bg: #dce6fb;
+  --lp-card-bg: #ffffff;
+  --lp-text-dark: #12172b;
+  --lp-text-muted: #6b7280;
+  --lp-border: #e5e7eb;
+  --lp-input-bg: #f9fafb;
+  --lp-radius-lg: 20px;
+  --lp-radius-md: 10px;
+  --lp-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.lp {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--lp-bg);
+  font-family: var(--lp-font);
+  padding: 40px 20px;
+}
+
+.lp-card {
+  width: 100%;
+  max-width: 380px;
+  background: var(--lp-card-bg);
+  border-radius: var(--lp-radius-lg);
+  box-shadow: 0 20px 50px rgba(30, 50, 120, 0.12);
+  padding: 36px 32px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Logo                                                                    */
+/* ---------------------------------------------------------------------- */
+
+.lp-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.lp-logo-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lp-logo-icon {
+  color: var(--lp-blue);
+}
+
+.lp-logo-text {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--lp-text-dark);
+}
+
+.lp-logo-accent {
+  color: var(--lp-blue);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Heading                                                                  */
+/* ---------------------------------------------------------------------- */
+
+.lp-title {
+  font-size: 24px;
+  font-weight: 800;
+  text-align: center;
+  margin: 0 0 4px;
+  color: var(--lp-text-dark);
+}
+
+.lp-subtext {
+  font-size: 13.5px;
+  text-align: center;
+  color: var(--lp-text-muted);
+  margin: 0 0 24px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Form                                                                     */
+/* ---------------------------------------------------------------------- */
+
+.lp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lp-label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--lp-text-dark);
+}
+
+.lp-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.lp-input-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--lp-text-muted);
+  pointer-events: none;
+}
+
+.lp-input {
+  width: 100%;
+  padding: 11px 12px 11px 38px;
+  border: 1px solid var(--lp-border);
+  border-radius: var(--lp-radius-md);
+  background: var(--lp-input-bg);
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--lp-text-dark);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.lp-input::placeholder {
+  color: #9ca3af;
+}
+
+.lp-input:focus {
+  border-color: var(--lp-blue);
+  box-shadow: 0 0 0 3px rgba(47, 94, 255, 0.12);
+  background: var(--lp-card-bg);
+}
+
+.lp-input-toggle {
+  position: absolute;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: var(--lp-text-muted);
+}
+
+.lp-input-toggle:hover {
+  color: var(--lp-text-dark);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Remember me / forgot password row                                       */
+/* ---------------------------------------------------------------------- */
+
+.lp-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13.5px;
+}
+
+.lp-checkbox-wrap {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--lp-text-dark);
+  cursor: pointer;
+  user-select: none;
+}
+
+.lp-checkbox {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--lp-blue);
+  cursor: pointer;
+}
+
+.lp-link {
+  color: var(--lp-blue);
+  font-weight: 500;
+}
+
+.lp-link:hover {
+  text-decoration: underline;
+}
+
+.lp-link-strong {
+  font-weight: 700;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Buttons                                                                  */
+/* ---------------------------------------------------------------------- */
+
+.lp-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14.5px;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: var(--lp-radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+
+.lp-btn-primary {
+  background: var(--lp-blue);
+  color: #ffffff;
+  margin-top: 4px;
+}
+
+.lp-btn-primary:hover {
+  background: var(--lp-blue-dark);
+}
+
+.lp-btn-google {
+  background: var(--lp-card-bg);
+  border-color: var(--lp-border);
+  color: var(--lp-text-dark);
+}
+
+.lp-btn-google:hover {
+  border-color: #c7d2fe;
+  background: #f9fafb;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Divider                                                                  */
+/* ---------------------------------------------------------------------- */
+
+.lp-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--lp-text-muted);
+  font-size: 12.5px;
+  margin: 22px 0 16px;
+}
+
+.lp-divider::before,
+.lp-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--lp-border);
+}
+
+.lp-divider span {
+  padding: 0 12px;
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Footer                                                                   */
+/* ---------------------------------------------------------------------- */
+
+.lp-footer-text {
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--lp-text-muted);
+  margin: 20px 0 0;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Responsive                                                               */
+/* ---------------------------------------------------------------------- */
+
+@media (max-width: 420px) {
+  .lp-card {
+    padding: 28px 22px;
+  }
+}

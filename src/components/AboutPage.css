@@ -1,0 +1,249 @@
+/* ==========================================================================
+   StudySystem AI — AboutPage styles
+   ========================================================================== */
+
+:root {
+  --ap-blue: #2f5eff;
+  --ap-text-dark: #12172b;
+  --ap-text-muted: #6b7280;
+  --ap-border: #e5e7eb;
+  --ap-bg: #ffffff;
+  --ap-panel-bg: #eef2fb;
+  --ap-white: #ffffff;
+  --ap-radius-lg: 16px;
+  --ap-radius-md: 12px;
+  --ap-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.ap {
+  font-family: var(--ap-font);
+  color: var(--ap-text-dark);
+  background: var(--ap-bg);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Navbar                                                                  */
+/* ---------------------------------------------------------------------- */
+
+.ap-navbar {
+  border-bottom: 1px solid var(--ap-border);
+  background: var(--ap-white);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.ap-navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.ap-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 17px;
+  white-space: nowrap;
+}
+
+.ap-logo-icon {
+  color: var(--ap-blue);
+  flex-shrink: 0;
+}
+
+.ap-logo-accent {
+  color: var(--ap-blue);
+}
+
+.ap-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.ap-nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ap-text-dark);
+  transition: color 0.15s ease;
+  padding-bottom: 2px;
+}
+
+.ap-nav-link:hover {
+  color: var(--ap-blue);
+}
+
+.ap-nav-link-active {
+  color: var(--ap-blue);
+  font-weight: 600;
+  border-bottom: 2px solid var(--ap-blue);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Intro section                                                          */
+/* ---------------------------------------------------------------------- */
+
+.ap-main {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 56px 24px 80px;
+}
+
+.ap-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 56px;
+}
+
+.ap-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--ap-blue);
+  margin: 0 0 20px;
+}
+
+.ap-paragraph {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--ap-text-muted);
+  margin: 0 0 16px;
+  max-width: 460px;
+}
+
+.ap-intro-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ap-intro-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--ap-radius-lg);
+  object-fit: contain;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Vision / Mission / Values cards                                         */
+/* ---------------------------------------------------------------------- */
+
+.ap-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 48px;
+}
+
+.ap-card {
+  background: var(--ap-panel-bg);
+  border-radius: var(--ap-radius-md);
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.ap-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--ap-white);
+  color: var(--ap-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  box-shadow: 0 2px 8px rgba(20, 30, 70, 0.08);
+}
+
+.ap-card-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: var(--ap-text-dark);
+}
+
+.ap-card-desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ap-text-muted);
+  margin: 0;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Stats strip                                                             */
+/* ---------------------------------------------------------------------- */
+
+.ap-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  background: var(--ap-panel-bg);
+  border-radius: var(--ap-radius-md);
+  padding: 28px 24px;
+}
+
+.ap-stat {
+  text-align: center;
+}
+
+.ap-stat-value {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--ap-blue);
+  margin-bottom: 4px;
+}
+
+.ap-stat-label {
+  font-size: 12.5px;
+  color: var(--ap-text-muted);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Responsive                                                              */
+/* ---------------------------------------------------------------------- */
+
+@media (max-width: 960px) {
+  .ap-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .ap-intro-image {
+    order: -1;
+  }
+
+  .ap-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .ap-nav-links {
+    display: none;
+  }
+
+  .ap-title {
+    font-size: 26px;
+  }
+
+  .ap-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

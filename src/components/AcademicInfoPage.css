@@ -1,0 +1,351 @@
+/* ==========================================================================
+   StudySystem AI — AcademicInfoPage styles
+   ========================================================================== */
+
+:root {
+  --aip-blue: #2f5eff;
+  --aip-blue-dark: #1e46e0;
+  --aip-text-dark: #12172b;
+  --aip-text-muted: #6b7280;
+  --aip-border: #e5e7eb;
+  --aip-bg: #f7f8fc;
+  --aip-white: #ffffff;
+  --aip-input-bg: #f9fafb;
+  --aip-badge-bg: #eef2fb;
+  --aip-radius-lg: 16px;
+  --aip-radius-md: 10px;
+  --aip-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.aip {
+  min-height: 100vh;
+  font-family: var(--aip-font);
+  color: var(--aip-text-dark);
+  background: var(--aip-bg);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Header                                                                   */
+/* ---------------------------------------------------------------------- */
+
+.aip-header {
+  background: var(--aip-white);
+  border-bottom: 1px solid var(--aip-border);
+  padding: 16px 32px;
+}
+
+.aip-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.aip-logo-icon {
+  color: var(--aip-blue);
+  flex-shrink: 0;
+}
+
+.aip-logo-accent {
+  color: var(--aip-blue);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Layout                                                                   */
+/* ---------------------------------------------------------------------- */
+
+.aip-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 60px;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Sidebar                                                                  */
+/* ---------------------------------------------------------------------- */
+
+.aip-sidebar {
+  background: var(--aip-white);
+  border: 1px solid var(--aip-border);
+  border-radius: var(--aip-radius-lg);
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.aip-sidebar-title {
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.aip-sidebar-subtitle {
+  font-size: 14px;
+  color: var(--aip-text-muted);
+  margin: 0 0 28px;
+}
+
+.aip-steps {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.aip-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.aip-step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--aip-badge-bg);
+  color: var(--aip-text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.aip-step-active .aip-step-number {
+  background: var(--aip-blue);
+  color: #ffffff;
+}
+
+.aip-step-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--aip-text-muted);
+  margin-bottom: 3px;
+}
+
+.aip-step-active .aip-step-title {
+  color: var(--aip-text-dark);
+}
+
+.aip-step-desc {
+  font-size: 13px;
+  color: var(--aip-text-muted);
+}
+
+.aip-info-box {
+  background: var(--aip-badge-bg);
+  border-radius: var(--aip-radius-md);
+  padding: 18px;
+}
+
+.aip-info-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--aip-blue);
+  margin-bottom: 9px;
+}
+
+.aip-info-text {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--aip-text-muted);
+  margin: 0;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Main content card                                                        */
+/* ---------------------------------------------------------------------- */
+
+.aip-content {
+  background: var(--aip-white);
+  border: 1px solid var(--aip-border);
+  border-radius: var(--aip-radius-lg);
+  padding: 36px 40px;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+}
+
+.aip-content-inner {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 32px;
+  align-items: center;
+}
+
+.aip-title {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.aip-subtitle {
+  font-size: 13.5px;
+  color: var(--aip-text-muted);
+  margin: 0 0 28px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Form                                                                      */
+/* ---------------------------------------------------------------------- */
+
+.aip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.aip-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.aip-label {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--aip-text-dark);
+}
+
+.aip-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.aip-input-icon {
+  position: absolute;
+  left: 18px;
+  color: var(--aip-text-muted);
+  pointer-events: none;
+}
+
+.aip-input,
+.aip-select {
+  width: 100%;
+  padding: 18px 18px 18px 52px;
+  border: 1.5px solid var(--aip-border);
+  border-radius: 16px;
+  background: var(--aip-input-bg);
+  font-size: 17px;
+  font-family: inherit;
+  color: var(--aip-text-dark);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+.aip-select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.aip-select:invalid {
+  color: #9ca3af;
+}
+
+.aip-input::placeholder {
+  color: #9ca3af;
+}
+
+.aip-input:focus,
+.aip-select:focus {
+  border-color: var(--aip-blue);
+  box-shadow: 0 0 0 3px rgba(47, 94, 255, 0.12);
+  background: var(--aip-white);
+}
+
+.aip-helper-text {
+  font-size: 12px;
+  color: var(--aip-text-muted);
+}
+
+.aip-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14.5px;
+  font-weight: 600;
+  padding: 13px 16px;
+  border-radius: var(--aip-radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  font-family: inherit;
+  margin-top: 6px;
+}
+
+.aip-btn-primary {
+  background: var(--aip-blue);
+  color: #ffffff;
+}
+
+.aip-btn-primary:hover {
+  background: var(--aip-blue-dark);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Illustration                                                             */
+/* ---------------------------------------------------------------------- */
+
+.aip-illustration-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aip-illustration-img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Responsive                                                               */
+/* ---------------------------------------------------------------------- */
+
+@media (max-width: 960px) {
+  .aip-main {
+    grid-template-columns: 1fr;
+  }
+
+  .aip-content-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .aip-illustration-col {
+    order: -1;
+    max-width: 220px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .aip-content {
+    padding: 26px 20px;
+  }
+
+  .aip-header {
+    padding: 14px 20px;
+  }
+}

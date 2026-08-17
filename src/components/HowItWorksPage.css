@@ -1,0 +1,341 @@
+/* ==========================================================================
+   StudySystem AI — HowItWorksPage styles
+   ========================================================================== */
+
+:root {
+  --hiw-blue: #2f5eff;
+  --hiw-text-dark: #12172b;
+  --hiw-text-muted: #6b7280;
+  --hiw-border: #e5e7eb;
+  --hiw-bg: #ffffff;
+  --hiw-panel-bg: #eef2fb;
+  --hiw-white: #ffffff;
+  --hiw-radius-lg: 16px;
+  --hiw-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.hiw {
+  font-family: var(--hiw-font);
+  color: var(--hiw-text-dark);
+  background: var(--hiw-bg);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Navbar                                                                  */
+/* ---------------------------------------------------------------------- */
+
+.hiw-navbar {
+  border-bottom: 1px solid var(--hiw-border);
+  background: var(--hiw-white);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.hiw-navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.hiw-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 17px;
+  white-space: nowrap;
+}
+
+.hiw-logo-icon {
+  color: var(--hiw-blue);
+  flex-shrink: 0;
+}
+
+.hiw-logo-accent {
+  color: var(--hiw-blue);
+}
+
+.hiw-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.hiw-nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--hiw-text-dark);
+  transition: color 0.15s ease;
+  padding-bottom: 2px;
+}
+
+.hiw-nav-link:hover {
+  color: var(--hiw-blue);
+}
+
+.hiw-nav-link-active {
+  color: var(--hiw-blue);
+  font-weight: 600;
+  border-bottom: 2px solid var(--hiw-blue);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Page header                                                             */
+/* ---------------------------------------------------------------------- */
+
+.hiw-main {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 56px 24px 80px;
+}
+
+.hiw-title {
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  color: var(--hiw-text-dark);
+  margin: 0 0 10px;
+}
+
+.hiw-subtitle {
+  font-size: 15px;
+  text-align: center;
+  color: var(--hiw-text-muted);
+  margin: 0 auto 56px;
+  max-width: 480px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Steps timeline                                                          */
+/* ---------------------------------------------------------------------- */
+
+.hiw-steps {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  margin-bottom: 64px;
+  flex-wrap: wrap;
+}
+
+.hiw-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 180px;
+}
+
+.hiw-step-icon {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.hiw-step-number {
+  position: absolute;
+  bottom: -6px;
+  right: -6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--hiw-white);
+  border: 2px solid var(--hiw-border);
+  color: var(--hiw-text-dark);
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hiw-icon-blue {
+  background: linear-gradient(135deg, #4f6bff, #2f5eff);
+}
+
+.hiw-icon-green {
+  background: linear-gradient(135deg, #22c55e, #15803d);
+}
+
+.hiw-icon-orange {
+  background: linear-gradient(135deg, #fbbf24, #d97706);
+}
+
+.hiw-icon-purple {
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+}
+
+.hiw-icon-teal {
+  background: linear-gradient(135deg, #2dd4bf, #0f766e);
+}
+
+.hiw-step-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  color: var(--hiw-text-dark);
+}
+
+.hiw-step-desc {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--hiw-text-muted);
+  margin: 0;
+  padding: 0 6px;
+}
+
+.hiw-step-connector {
+  width: 40px;
+  height: 2px;
+  background: var(--hiw-border);
+  margin-top: 32px;
+  flex-shrink: 0;
+}
+
+/* ---------------------------------------------------------------------- */
+/* AI Technology panel                                                     */
+/* ---------------------------------------------------------------------- */
+
+.hiw-tech-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  background: var(--hiw-panel-bg);
+  border-radius: var(--hiw-radius-lg);
+  padding: 40px;
+}
+
+.hiw-tech-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--hiw-blue);
+  margin: 0 0 12px;
+}
+
+.hiw-tech-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--hiw-text-muted);
+  margin: 0 0 24px;
+  max-width: 440px;
+}
+
+.hiw-tech-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hiw-tech-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hiw-tech-item-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--hiw-white);
+  color: var(--hiw-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(20, 30, 70, 0.08);
+}
+
+.hiw-tech-item-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--hiw-text-dark);
+}
+
+.hiw-tech-item-subtitle {
+  font-size: 12px;
+  color: var(--hiw-text-muted);
+}
+
+.hiw-tech-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hiw-tech-img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Responsive                                                              */
+/* ---------------------------------------------------------------------- */
+
+@media (max-width: 960px) {
+  .hiw-tech-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .hiw-tech-right {
+    order: -1;
+  }
+}
+
+@media (max-width: 860px) {
+  .hiw-nav-links {
+    gap: 18px;
+  }
+
+  .hiw-step-connector {
+    display: none;
+  }
+
+  .hiw-steps {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hiw-nav-links {
+    display: none;
+  }
+
+  .hiw-title {
+    font-size: 28px;
+  }
+
+  .hiw-step {
+    width: 45%;
+  }
+
+  .hiw-tech-panel {
+    padding: 28px 22px;
+  }
+}
